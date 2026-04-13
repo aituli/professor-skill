@@ -1,0 +1,10 @@
+# Professor Skill Dependencies
+
+# No external dependencies required for basic usage
+# Tools use Python standard library only
+
+# Optional: For enhanced discipline detection
+# scikit-learn>=1.2.0
+
+# Optional: For academic paper processing
+# PyPDF2>=3.0.0
